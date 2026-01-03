@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='ex1.css'>
+    <link rel="stylesheet" href="ex.css">
+</head>
+<body>
+    <form>
+        <div>
+            <label for="nom">nom</label>
+            <input type="text" name="" placeholder="saisir votre nom" required id="nom">
+            <small class="error"></small>
+        </div>
+         <div>
+            <label for="prenom">prenom</label>
+            <input type="text" name="" placeholder="saisir votre prenom" required id="prenom">
+            <small class="error"></small>
+        </div>
+        <div>
+            <label>sexe</label>
+            <input type="radio" name="sexe" id="h">
+            <label for="h">H</label>
+             <input type="radio" name="sexe" id="f">
+            <label for="f">F</label>
+            <small class="error"></small>
+        </div>
+        <div>
+            <label>sans emploi</label>
+            <input type="checkbox" name="emploi" id="emploi">
+            <small class="error"></small>
+        </div>
+        <div>
+            <label for="dateN">date de naissance</label>
+            <input type="date" name="" id="dateN">
+            <small class="error"></small>
+        </div>
+        <div>
+        <label for="ville" >ville</label>
+        <select id="ville">
+            <option value="">choisir votre ville</option>
+            <option value="bizerte">bizerte</option>
+            <option value="tunis">tunis</option>
+            <option value="sousse">sousse</option>
+            <option value="jandouba">jandouba</option>
+        </select>
+        <small class="error"></small>
+        </div>
+        <button type="button" onclick="afficher()">phrase</button>
+        <div>
+            <textarea name="" id="phrase" cols="100" rows="10"></textarea>
+            <small class="error"></small>
+        </div>
+    </form>
+    <script src="ex.js"></script>
+</body>
+</html>
